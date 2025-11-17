@@ -27,3 +27,17 @@
 .project-link:hover {
     color: inherit;
 }
+:root {
+    --accessible-primary: #084298;
+}
+.bg-primary {
+    background-color: var(--accessible-primary) !important;
+}
+.text-primary {
+    color: var(--accessible-primary) !important;
+}
+.badge.bg-info,
+.badge.bg-warning,
+.badge.bg-light {
+    color: #000 !important;
+}
